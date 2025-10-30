@@ -1,4 +1,4 @@
-#banner{
+#banner {
     position: relative;
     width: 912px;
     height: 63px;
@@ -7,7 +7,8 @@
     background-color: #b8bbbb80;
 }
 
-#banner .text1, #banner .text2{
+#banner .text1,
+#banner .text2 {
     position: relative;
     display: inline-block;
     margin-top: 15px;
@@ -15,12 +16,12 @@
     border: 1px solid #666;
 }
 
-#banner .text1{
+#banner .text1 {
     font-size: 24px;
     margin-left: 23px;
 }
 
-#banner .text2{
+#banner .text2 {
     font-size: 16px;
     margin-left: 53px;
 }
